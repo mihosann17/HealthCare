@@ -1,0 +1,14 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "web",
+      "runtimeExecutable": "cmd",
+      "runtimeArgs": [
+        "/c",
+        "cd /d E:\\healthCare\\app && C:\\Users\\yokot\\dev\\flutter\\bin\\flutter.bat run -d web-server --web-port=8642"
+      ],
+      "port": 8642
+    }
+  ]
+}

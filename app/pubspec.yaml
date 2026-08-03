@@ -1,0 +1,33 @@
+name: health_band
+description: "自作ヘルスケア・ウェアラブル用アプリ(docs/データ連携仕様.md 準拠)"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  # ローカルDB(SQLite)。仕様書 §9
+  drift: ^2.28.0
+  drift_flutter: ^0.2.7
+  sqlite3_flutter_libs: ^0.5.39
+  # グラフ表示
+  fl_chart: ^1.1.1
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  # driftのコード生成
+  drift_dev: ^2.28.0
+  build_runner: ^2.7.1
+
+flutter:
+  uses-material-design: true
