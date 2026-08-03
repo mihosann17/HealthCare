@@ -10,6 +10,7 @@
 ## 開発ワークフロー
 
 - **mainへの直接pushは禁止**(ブランチ保護で強制済み)。作業ブランチ → PR → CI(`flutter`ジョブ)グリーン → マージ
+- **マージはユーザーが行う**。ClaudeはPR作成まで(CIグリーンを確認して報告し、マージはユーザーの判断に委ねる)
 - CIは `.github/workflows/ci.yml`(`flutter analyze` + `flutter test`)
 - PR作成は `gh pr create`(gh CLIは認証済み)
 
