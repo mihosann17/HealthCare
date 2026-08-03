@@ -1,0 +1,22 @@
+{
+  // F5(実行とデバッグ)の起動構成
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "HC-Band (Chrome)",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/app",
+      "program": "lib/main.dart",
+      "deviceId": "chrome"
+    },
+    {
+      "name": "HC-Band (Windows)",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/app",
+      "program": "lib/main.dart",
+      "deviceId": "windows"
+    }
+  ]
+}
