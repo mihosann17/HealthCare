@@ -1,4 +1,26 @@
 {
   // Flutter SDKの場所(この開発機のインストール先。他のPCで開く場合は合わせて変更)
-  "dart.flutterSdkPath": "C:\\Users\\yokot\\dev\\flutter"
+  "dart.flutterSdkPath": "C:\\Users\\yokot\\dev\\flutter",
+  "chat.tools.terminal.autoApprove": {
+    "/^flutter --version; flutter pub get$/": {
+      "approve": true,
+      "matchCommandLine": true
+    },
+    "/^flutter analyze$/": {
+      "approve": true,
+      "matchCommandLine": true
+    },
+    "/^git remote -v$/": {
+      "approve": true,
+      "matchCommandLine": true
+    },
+    "/^git diff -- \\.vscode/settings\\.json$/": {
+      "approve": true,
+      "matchCommandLine": true
+    },
+    "/^git switch -c chore/settings-auto-approve; git add \\.vscode/settings\\.json; git commit -m \"VS Code設定: 安全な定型コマンドの自動承認を追加\"; git push -u origin chore/settings-auto-approve$/": {
+      "approve": true,
+      "matchCommandLine": true
+    }
+  }
 }
