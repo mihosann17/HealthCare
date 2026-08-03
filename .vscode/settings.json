@@ -1,6 +1,6 @@
 {
-  // Flutter SDKの場所(この開発機のインストール先。他のPCで開く場合は合わせて変更)
-  "dart.flutterSdkPath": "C:\\Users\\yokot\\dev\\flutter",
+  // Flutter SDKの場所(ローカル環境変数 FLUTTER_ROOT を参照。公開リポジトリに個人名パスを残さない)
+  "dart.flutterSdkPath": "${env:FLUTTER_ROOT}",
   "chat.tools.terminal.autoApprove": {
     "/^flutter --version; flutter pub get$/": {
       "approve": true,
@@ -19,6 +19,14 @@
       "matchCommandLine": true
     },
     "/^git switch -c chore/settings-auto-approve; git add \\.vscode/settings\\.json; git commit -m \"VS Code設定: 安全な定型コマンドの自動承認を追加\"; git push -u origin chore/settings-auto-approve$/": {
+      "approve": true,
+      "matchCommandLine": true
+    },
+    "/^Set-Location e:\\\\healthCare; gh pr create --base main --head chore/settings-auto-approve --title \"VS Code設定: 安全な定型コマンドの自動承認を追加\" --body \"## 概要\n- `\\.vscode/settings\\.json` に `chat\\.tools\\.terminal\\.autoApprove` を追加\n- 以下の定型コマンドを自動承認対象に設定\n  - `flutter --version; flutter pub get`\n  - `flutter analyze`\n  - `git remote -v`\n  - `git diff -- \\.vscode/settings\\.json`\n\n## 背景\n- 繰り返し実行する読み取り中心の定型コマンドを都度承認する手間を削減するため\n\n## 影響範囲\n- VS Codeワークスペース設定のみ（アプリ実装・ビルド成果物への影響なし）\n\n## 確認\n- `flutter analyze` はローカルで `No issues found!` を確認済み\"$/": {
+      "approve": true,
+      "matchCommandLine": true
+    },
+    "/^git add \\.vscode/settings\\.json; git commit -m \"VS Code設定: Flutter SDKパスを環境変数参照に変更\"; git push$/": {
       "approve": true,
       "matchCommandLine": true
     }
