@@ -20,4 +20,6 @@ jobs:
           cache: true
       - run: flutter pub get
       - run: flutter analyze
-      - run: flutter test
+      - run: flutter test --coverage
+      # ロジック層は各ファイル80%未満で失敗
+      - run: dart run tool/check_coverage.dart
