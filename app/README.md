@@ -22,7 +22,8 @@ lib/
 ```powershell
 flutter pub get                              # 依存取得(Windowsは開発者モード必須)
 dart run build_runner build --delete-conflicting-outputs   # driftコード生成(db.g.dart)
-flutter test                                 # テスト
+flutter test --coverage                      # テスト(coverage/lcov.info を生成)
+dart run tool/check_coverage.dart            # ロジック層のファイル毎カバレッジ検証(80%未満で失敗)
 flutter run -d chrome                        # ブラウザで実行
 ```
 
